@@ -2,7 +2,7 @@
 
 ## Datos de los integrantes
 
-- **Integrante(s):** Alejandro del Jesus Diaz Lopez *(agrega aquí a los demás integrantes del equipo)*
+- **Integrante(s):** Alejandro del Jesus Diaz Lopez 
 - **Matrícula:** 191087
 - **Materia:** Programación avanzada (IA)
 - **Profesor:** Jesús Alejandro Flores Hernández
