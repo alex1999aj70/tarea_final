@@ -1,6 +1,6 @@
 # Resumen: conceptos teóricos de los algoritmos genéticos
 
-**Autor:** Alejandro del Jesus Diaz Lopez · Matrícula 191087 *(agrega aquí a los demás integrantes del equipo)*
+**Autor:** Alejandro del Jesus Diaz Lopez · Matrícula 191087 
 **Materia:** Programación avanzada (IA) · FCI UNACAR · Profesor: Jesús Alejandro Flores Hernández
 
 ## ¿Qué es un algoritmo genético?
